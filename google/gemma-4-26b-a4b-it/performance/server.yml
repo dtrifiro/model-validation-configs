@@ -1,0 +1,10 @@
+# Gemma 4 26B A4B Instruct (MoE) - Multimodal model
+# NOTE: max-num-batched-tokens must be >= max_tokens_per_mm_item (2496)
+# because vLLM forces --disable_chunked_mm_input for Gemma4 models
+# due to multimodal-bidirectional attention.
+max-model-len: 8192
+max-num-batched-tokens: 32768
+tensor-parallel-size: 1
+trust-remote-code: true
+uvicorn-log-level: debug
+no-enable-prefix-caching: true
